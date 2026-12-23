@@ -39,3 +39,8 @@ obj5.b.c = 160;
 obj5.a = 345;
 console.log("after obj3", obj3); //after  obj3 { a: 1, b: { c: 3 } }
 console.log("after obj5", obj5); //after obj5 { a: 345, b: { c: 160 } }
+
+// Object.entries()
+const user = {
+  name: "Tapss",
+};
